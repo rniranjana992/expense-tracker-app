@@ -1,0 +1,133 @@
+.categories-page {
+  padding: 80px 20px 40px;
+  background: linear-gradient(135deg, #f0f4f8, #e6f0ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.categories-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 25px;
+  max-width: 950px;
+  width: 100%;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.12);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.categories-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+.categories-card h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #111827;
+}
+
+/* Add category form */
+.add-category-form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.add-category-form input {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  width: 220px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.add-category-form input:focus {
+  border-color: #3b82f6;
+}
+
+.add-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.add-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Grid of categories */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: #e6f0ff;
+  padding: 20px;
+  border-radius: 20px;
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.category-card h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  background: #dbeafe;
+}
+
+/* Delete icon */
+.delete-icon {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: #ef4444;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.delete-icon:hover {
+  color: #b91c1c;
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .categories-card {
+    padding: 30px 20px;
+  }
+  .categories-grid {
+    gap: 15px;
+  }
+  .category-card {
+    padding: 15px;
+  }
+  .add-category-form input {
+    width: 140px;
+  }
+}

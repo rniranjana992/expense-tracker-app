@@ -1,0 +1,117 @@
+.page-container {
+  padding-top: 80px; /* more space from navbar */
+  padding-bottom: 40px;
+  background: linear-gradient(135deg, #f0f4f8, #e6f0ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.form-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 20px;
+  max-width: 360px; /* slightly smaller horizontally */
+  width: 100%;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-top: 60px; /* extra spacing from navbar */
+}
+
+.form-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.form-card h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #111827;
+  text-align: center;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59,130,246,0.2);
+}
+
+.primary-btn {
+  padding: 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.primary-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Card link to Goals page */
+.card-link {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.card-link p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.link-btn {
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.link-btn:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .page-container {
+    padding-top: 70px;
+    padding-bottom: 30px;
+  }
+
+  .form-card {
+    max-width: 95%;
+    padding: 25px 15px;
+    margin-top: 40px;
+  }
+}

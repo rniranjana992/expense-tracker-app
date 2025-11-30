@@ -1,0 +1,91 @@
+/* Global Reset & Layout */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* prevent horizontal scrolling */
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* Main content wrapper */
+.main-content {
+  width: 100%;
+  max-width: 1280px; /* keeps layout centered */
+  margin: 0 auto;
+  padding: 2rem;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+/* Logo Styles */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+  max-width: 100%;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Card Styles */
+.card {
+  padding: 2em;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Read the docs link */
+.read-the-docs {
+  color: #888;
+}
+
+/* Images & Media */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive text */
+.text-overflow {
+  overflow-wrap: break-word;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 1rem;
+  }
+  .logo {
+    height: 4.5em;
+    padding: 1em;
+  }
+  .card {
+    padding: 1em;
+  }
+}
